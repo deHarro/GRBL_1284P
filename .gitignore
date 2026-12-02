@@ -8,3 +8,5 @@ x64/
 *.ncb
 *.sdf
 *.opensdf
+__vm/Compile.vmps.xml
+__vm/Upload.vmps.xml
